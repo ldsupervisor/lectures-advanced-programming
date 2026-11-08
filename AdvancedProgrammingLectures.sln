@@ -4,9 +4,6 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 VisualStudioVersion = 18.8.12009.203
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lecture_1", "Lecture_1", "{107DA9C5-1AA7-49F7-99CC-A71D1BBB2391}"
-	ProjectSection(SolutionItems) = preProject
-		mcp.json = mcp.json
-	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lecture_2", "Lecture_2", "{8D514DD2-3964-4645-BB1B-68D5241FE1FC}"
 EndProject
@@ -43,6 +40,9 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "RestaurantXML", "RestaurantXML", "{69B41BC4-9883-4D2B-BD1E-80E6F89B3A38}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "MCPServer", "MCPServer", "{604B25C9-A032-4A13-A3E3-E21A1BCEF2BE}"
+	ProjectSection(SolutionItems) = preProject
+		.mcp.json = .mcp.json
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
