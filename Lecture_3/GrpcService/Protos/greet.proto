@@ -2,20 +2,40 @@ syntax = "proto3";
 
 option csharp_namespace = "GrpcService";
 
-package greet;
+package restaurant;
 
-// The greeting service definition.
-service Greeter {
-  // Sends a greeting
-  rpc SayHello (HelloRequest) returns (HelloReply);
+service RestaurantMenu {
+  rpc ListMenu (ListMenuRequest) returns (Menu);
+  rpc GetMenuItem (GetMenuItemRequest) returns (MenuItem);
+  rpc AddMenuItem (AddMenuItemRequest) returns (MenuItem);
 }
 
-// The request message containing the user's name.
-message HelloRequest {
+message ListMenuRequest {
+}
+
+message GetMenuItemRequest {
+  int32 id = 1;
+}
+
+message AddMenuItemRequest {
   string name = 1;
+  string category = 2;
+  string type = 3;
+  string cooking = 4;
+  int32 portions = 5;
+  double price = 6;
 }
 
-// The response message containing the greetings.
-message HelloReply {
-  string message = 1;
+message MenuItem {
+  int32 id = 1;
+  string name = 2;
+  string category = 3;
+  string type = 4;
+  string cooking = 5;
+  int32 portions = 6;
+  double price = 7;
+}
+
+message Menu {
+  repeated MenuItem items = 1;
 }
