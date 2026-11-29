@@ -1,0 +1,23 @@
+services:
+  dice-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "7001:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__Redis: redis:6379
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - dice-redis-data:/data
+    command: redis-server --appendonly yes
+
+volumes:
+  dice-redis-data:

@@ -1,0 +1,21 @@
+{
+  "profiles": {
+    "GraphQL": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "graphql",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:58155;http://localhost:58156"
+    },
+    "Docker Compose": {
+      "commandName": "Executable",
+      "executablePath": "docker",
+      "commandLineArgs": "compose up --build",
+      "workingDirectory": ".",
+      "launchBrowser": true,
+      "launchUrl": "http://localhost:7001/graphql"
+    }
+  }
+}
